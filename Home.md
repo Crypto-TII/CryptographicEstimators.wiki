@@ -1,0 +1,1 @@
+Welcome $$f(x)$$
